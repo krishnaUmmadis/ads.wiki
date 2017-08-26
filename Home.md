@@ -1,13 +1,10 @@
 Welcome to the ads wiki!
-* Sorting Algorithms
+********Sorting Algorithms********
+Insertion Sort
+Merge Sort
+Quick Sort
+Heap Sort
+Counting Sort
+Radix Sort
+Bucket Sort
 
-***
-dwdwedewadewdwed
-
-
-
-***
-
-***
-
-***
